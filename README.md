@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-78-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-79-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -106,6 +106,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [TokenReply](https://www.tokenreply.com/docs/models)                                          | [Models](https://www.tokenreply.com/docs/models)                               | [Requirements](https://www.tokenreply.com/docs/plans) | ✅      | 2026-11-29   | [Status](https://www.tokenreply.com/) |
 | [UnoRouter](https://unorouter.com/en)                                                        | [Models](https://gratisfy.xyz/terminal?cap=none&providers=unorouter)           | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-11-29   | [Status](https://gratisfy.xyz/status) |
 | [ValorGPT](https://www.valorgpt.com/models)                                                  | [Models](https://gratisfy.xyz/terminal?cap=none&providers=valorgpt)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-11-29   | [Status](https://gratisfy.xyz/status) |
+| [Veida AI](https://veida.ai/) | [Models](https://veida.ai/image) | [Requirements](https://veida.readthedocs.io/en/latest/chatgpt-image-limits-and-plans/) | ✅ | 2026-11-30 | [Status](https://veida.ai/) |
 | [Vercel AI Gateway](https://vercel.com/ai-gateway/models?freeTier=true)                     | [Models](https://vercel.com/ai-gateway/models?freeTier=true)                   | [Requirements](https://vercel.com/docs/ai-gateway/pricing) | ✅      | 2026-11-29   | [Status](https://gratisfy.xyz/status) |
 | [Void AI](https://voidai.app/)                                                               | [Models](https://gratisfy.xyz/terminal?cap=none&providers=voidai)              | [Requirements](https://gratisfy.xyz/providers) | ❌      | 2026-11-29   | [Status](https://gratisfy.xyz/status) |
 | [Xeven Worker](https://ai-image-api.xeven.workers.dev/img)                                   | [Models](https://gratisfy.xyz/terminal?cap=none&providers=xeven-worker)        | [Requirements](https://gratisfy.xyz/providers) | ❌      | 2026-11-29   | [Status](https://gratisfy.xyz/status) |
