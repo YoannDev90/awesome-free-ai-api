@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-78-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-79-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -66,6 +66,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [Hetzner Inference](https://experiments.hetzner.com)                                          | [Models](https://gratisfy.xyz/terminal?cap=none&providers=hetzner)             | [Requirements](https://docs.hetzner.com/general/company-and-policy/experiments/inference/) | ✅      | 2026-12-06   | [Status](https://gratisfy.xyz/status) |
 | [Hugging Face Inference](https://huggingface.co/docs/inference-providers)                  | [Models](https://huggingface.co/inference/models)                              | [Requirements](https://huggingface.co/docs/inference-providers) | ✅      | 2026-12-06   | [Status](https://huggingface.co/inference/models) |
 | [IBM watsonx.ai](https://cloud.ibm.com/docs/apis/watsonx-ai)                                 | [Models](https://gratisfy.xyz/terminal?cap=none&providers=watsonx)             | [Requirements](https://ibm.github.io/watsonx-ai-python-sdk/v1.5.14/fm_models.html) | ✅      | 2026-12-06   | [Status](https://gratisfy.xyz/status) |
+| [Impact Relay](https://impact-relay.com/models)                                             | [Models](https://impact-relay.com/models)                                      | [Requirements](https://impact-relay.com/docs#free-models) | ✅      | 2026-12-07   | [Status](https://impact-relay.com/status) |
 | [Inception Platform](https://platform.inceptionlabs.ai/)                                                              | [Models](https://docs.inceptionlabs.ai/get-started/models#models-endpoints-and-pricing)                                           | [Requirements](https://docs.inceptionlabs.ai/get-started/get-started)           | ❌      | 2026-12-06   | [Status](https://platform.inceptionlabs.ai/) |
 | [Inference.net](https://inference.net)                                                      | [Models](https://inference.net/models/)                                           | [Requirements](https://docs.inference.net/api/api-quickstart)           | ✅      | 2026-12-06   | [Status](https://inference.net) |
 | [LiteRouter](https://literouter.com/model_list)                                              | [Models](https://gratisfy.xyz/terminal?cap=none&providers=literouter)          | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-06   | [Status](https://gratisfy.xyz/status) |
@@ -209,6 +210,11 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ```diff
 + Add cheapllm.shop, Coarena
 - Remove ZenLLM, Resurge, SwiftRouter, SixFinger API, Hubs, Crax, Completions
+```
+
+- **December 2026**
+```diff
++ Add Impact Relay
 ```
 
 </details>
