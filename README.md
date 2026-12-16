@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-121-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-122-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -138,6 +138,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [Synap](https://synap.linkrra.com) | [Models](https://synap.linkrra.com/v1/models) | [Requirements](https://synap.linkrra.com/pricing) | ✅ | 2026-12-16 | [Status](https://synap.linkrra.com) |
 | [Tencent Hunyuan](https://console.cloud.tencent.com/hunyuan) | [Models](https://api.hunyuan.cloud.tencent.com/v1/models) | [Requirements](https://console.cloud.tencent.com/hunyuan) | ✅ | 2026-12-16 | [Status](https://console.cloud.tencent.com/hunyuan) |
 | [Tenstorrent](https://console.tenstorrent.com) | [Models](https://console.tenstorrent.com/v1/models) | [Requirements](https://console.tenstorrent.com) | ✅ | 2026-12-16 | [Status](https://console.tenstorrent.com) |
+| [Together AI](https://www.together.ai) | [Models](https://api.together.xyz/v1/models) | [Requirements](https://www.together.ai) | ✅ | 2026-12-16 | [Status](https://www.together.ai) |
 | [Tokeness](https://tokeness.ai) | [Models](https://n.tokeness.dev/v1/models) | [Requirements](https://tokeness.ai/pricing) | ✅ | 2026-12-16 | [Status](https://tokeness.ai) |
 | [TokenHarbor](https://tokenharbor.ai/)                                                       | [Models](https://tokenharbor.ai/models?category=free)                          | [Requirements](https://tokenharbor.ai/docs) | ❌ | 2026-10-06 | |
 | [TokenReply](https://www.tokenreply.com/docs/models)                                          | [Models](https://www.tokenreply.com/docs/models)                               | [Requirements](https://www.tokenreply.com/docs/plans) | ✅      | 2026-12-16   | [Status](https://www.tokenreply.com/) |
@@ -256,7 +257,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 
 - **December 2026**
 ```diff
-+ Add Impact Relay, AetherComputee, ZenLLM, GrexLabs, AION Labs, Bee By HEOSSI, FortyTwo, Free.ai, Gonka Broker, HelixMind, Intern AI, Kado AI, Kenari AI, Kilo Gateway, Mixlayer, Orcarouter, Poixe AI, PLaMo API, SEA-LION, Synap, Typhoon AI, Vaaya AI, xKiro AI, Zylo API, Agnes AI, Concentrate AI, APIShare, Auriko, Electra API, Inpherio AI, LLMTR, Munito AI, Opper, Tenstorrent, Tokeness, Kimi (Moonshot), Alibaba Bailian, ModelScope, Tencent Hunyuan, Baidu Qianfan, Volcengine Ark, iFlytek Spark, MiniMax, StepFun, Baichuan
++ Add Impact Relay, AetherComputee, ZenLLM, GrexLabs, AION Labs, Bee By HEOSSI, FortyTwo, Free.ai, Gonka Broker, HelixMind, Intern AI, Kado AI, Kenari AI, Kilo Gateway, Mixlayer, Orcarouter, Poixe AI, PLaMo API, SEA-LION, Synap, Typhoon AI, Vaaya AI, xKiro AI, Zylo API, Agnes AI, Concentrate AI, APIShare, Auriko, Electra API, Inpherio AI, LLMTR, Munito AI, Opper, Tenstorrent, Tokeness, Kimi (Moonshot), Alibaba Bailian, ModelScope, Tencent Hunyuan, Baidu Qianfan, Volcengine Ark, iFlytek Spark, MiniMax, StepFun, Baichuan, Together AI
 - Remove Onomeo (site returns 404), AIchixia (deployment disabled)
 + Rename BlazeAI to BlazeAPI (blazeapi.org)
 ```
