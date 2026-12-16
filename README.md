@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-109-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-110-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -128,6 +128,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [Subaxis](https://subaxis.dev/)                                                              | [Models](https://gratisfy.xyz/terminal?cap=none&providers=subaxis)             | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [SubNP](https://subnp.com/free-api)                                                          | [Models](https://gratisfy.xyz/terminal?cap=none&providers=subnp)               | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [Synap](https://synap.linkrra.com) | [Models](https://synap.linkrra.com/v1/models) | [Requirements](https://synap.linkrra.com/pricing) | ✅ | 2026-12-16 | [Status](https://synap.linkrra.com) |
+| [Tenstorrent](https://console.tenstorrent.com) | [Models](https://console.tenstorrent.com/v1/models) | [Requirements](https://console.tenstorrent.com) | ✅ | 2026-12-16 | [Status](https://console.tenstorrent.com) |
 | [TokenHarbor](https://tokenharbor.ai/)                                                       | [Models](https://tokenharbor.ai/models?category=free)                          | [Requirements](https://tokenharbor.ai/docs) | ❌ | 2026-10-06 | |
 | [TokenReply](https://www.tokenreply.com/docs/models)                                          | [Models](https://www.tokenreply.com/docs/models)                               | [Requirements](https://www.tokenreply.com/docs/plans) | ✅      | 2026-12-16   | [Status](https://www.tokenreply.com/) |
 | [Typhoon AI](https://opentyphoon.ai) | [Models](https://api.opentyphoon.ai/v1/models) | [Requirements](https://opentyphoon.ai) | ✅ | 2026-12-16 | [Status](https://opentyphoon.ai) |
