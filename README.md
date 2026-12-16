@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-87-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-88-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -77,6 +77,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [Inception Platform](https://platform.inceptionlabs.ai/)                                                              | [Models](https://docs.inceptionlabs.ai/get-started/models#models-endpoints-and-pricing)                                           | [Requirements](https://docs.inceptionlabs.ai/get-started)           | ❌      | 2026-12-16   | [Status](https://platform.inceptionlabs.ai/) |
 | [Inference.net](https://inference.net)                                                      | [Models](https://inference.net/models/)                                           | [Requirements](https://inference.net/docs/api/quickstart/)           | ✅      | 2026-12-16   | [Status](https://inference.net) |
 | [Intern AI](https://internlm.intern-ai.org.cn) | [Models](https://chat.intern-ai.org.cn/api/v1/models) | [Requirements](https://internlm.intern-ai.org.cn/api) | ✅ | 2026-12-16 | [Status](https://internlm.intern-ai.org.cn) |
+| [Kado AI](https://kado.so) | [Models](https://api.kado.so/v1/models) | [Requirements](https://kado.so/docs) | ✅ | 2026-12-16 | [Status](https://kado.so) |
 | [LiteRouter](https://literouter.com/model_list)                                              | [Models](https://gratisfy.xyz/terminal?cap=none&providers=literouter)          | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [LLM-Gateway](https://llmgateway.io/models?filters=1&free=true)                              | [Models](https://gratisfy.xyz/terminal?cap=none&providers=llmgateway)          | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [LLM7](https://llm7.io)                                                                      | [Models](https://gratisfy.xyz/terminal?cap=none&providers=llm7)                | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
