@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-82-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-83-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -60,6 +60,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [EvolveX](https://www.evolvex.gg/)                                                            | [Models](https://www.evolvex.gg/docs)                                          | [Requirements](https://www.evolvex.gg/docs)    | ✅      | 2026-12-16   | [Status](https://www.evolvex.gg/) |
 | [FastRouter](https://fastrouter.ai/models/)                                                  | [Models](https://gratisfy.xyz/terminal?cap=none&providers=fastrouter)          | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [Flowbar AI](https://flowbarai.com/pricing)                                                   | [Models](https://gratisfy.xyz/terminal?cap=none&providers=flowbar)             | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
+| [FortyTwo](https://fortytwo.network) | [Models](https://api.fortytwo.network/v1/models) | [Requirements](https://fortytwo.network) | ✅ | 2026-12-16 | [Status](https://fortytwo.network) |
 | [FreeInference](https://freeinference.org)                                                | [Models](https://doc.freeinference.org/models)                                  | [Requirements](https://freeinference.org/) | ✅      | 2026-12-16   | [Status](https://doc.freeinference.org/) |
 | [FreeTheAI](https://freetheai.org/models)                                                   | [Models](https://gratisfy.xyz/terminal?cap=none&providers=secrets)             | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [GitHub Models](https://github.com/marketplace?type=models)                                  | [Models](https://gratisfy.xyz/terminal?cap=none&providers=github-models)       | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
