@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-103-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-104-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -45,6 +45,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [APIShare](https://apishare.cc) | [Models](https://apishare.cc/v1/models) | [Requirements](https://apishare.cc/docs) | ✅ | 2026-12-16 | [Status](https://apishare.cc) |
 | [AquaDevs](https://aquadevs.com/plan)                                                        | [Models](https://gratisfy.xyz/terminal?cap=none&providers=aquadevs)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [Atessa](https://atessa.top/)                                                                | [Models](https://atessa.top/)                                                  | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://atessa.top/) |
+| [Auriko](https://www.auriko.ai) | [Models](https://api.auriko.ai/v1/models) | [Requirements](https://www.auriko.ai/pricing) | ✅ | 2026-12-16 | [Status](https://www.auriko.ai) |
 | [AwanLLM](https://www.awanllm.com/models)                                                    | [Models](https://gratisfy.xyz/terminal?cap=none&providers=awanllm)             | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [BazaarLink](https://bazaarlink.ai/free)                                                     | [Models](https://gratisfy.xyz/terminal?cap=none&providers=bazaarlink)          | [Requirements](https://bazaarlink.ai/free)     | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [Bee By HEOSSI](https://bee.heossi.com) | [Models](https://api.bee.heossi.com/bee/models) | [Requirements](https://bee.heossi.com/pricing) | ✅ | 2026-12-16 | [Status](https://bee.heossi.com) |
