@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-119-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-120-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -130,6 +130,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [SambaNova Cloud](https://cloud.sambanova.ai)                                              | [Models](https://cloud.sambanova.ai)                                            | [Requirements](https://docs.sambanova.ai/docs/en/models/rate-limits) | ✅      | 2026-12-16   | [Status](https://docs.sambanova.ai/docs/en/models/rate-limits) |
 | [SEA-LION](https://playground.sea-lion.ai) | [Models](https://api.sea-lion.ai/v1/models) | [Requirements](https://playground.sea-lion.ai/pricing) | ✅ | 2026-12-16 | [Status](https://playground.sea-lion.ai) |
 | [SiliconFlow](https://cloud.siliconflow.cn)                                               | [Models](https://cloud.siliconflow.cn/models)                                  | [Requirements](https://docs.siliconflow.com) | ✅      | 2026-12-16   | [Status](https://cloud.siliconflow.cn/models) |
+| [StepFun](https://platform.stepfun.com) | [Models](https://api.stepfun.com/v1/models) | [Requirements](https://platform.stepfun.com) | ✅ | 2026-12-16 | [Status](https://platform.stepfun.com) |
 | [StudioLM](https://studiolm.dev/)                                                            | [Models](https://gratisfy.xyz/terminal?cap=none&providers=studiolm)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [Subaxis](https://subaxis.dev/)                                                              | [Models](https://gratisfy.xyz/terminal?cap=none&providers=subaxis)             | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [SubNP](https://subnp.com/free-api)                                                          | [Models](https://gratisfy.xyz/terminal?cap=none&providers=subnp)               | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
@@ -254,7 +255,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 
 - **December 2026**
 ```diff
-+ Add Impact Relay, AetherComputee, ZenLLM, GrexLabs, AION Labs, Bee By HEOSSI, FortyTwo, Free.ai, Gonka Broker, HelixMind, Intern AI, Kado AI, Kenari AI, Kilo Gateway, Mixlayer, Orcarouter, Poixe AI, PLaMo API, SEA-LION, Synap, Typhoon AI, Vaaya AI, xKiro AI, Zylo API, Agnes AI, Concentrate AI, APIShare, Auriko, Electra API, Inpherio AI, LLMTR, Munito AI, Opper, Tenstorrent, Tokeness, Kimi (Moonshot), Alibaba Bailian, ModelScope, Tencent Hunyuan, Baidu Qianfan, Volcengine Ark, iFlytek Spark, MiniMax
++ Add Impact Relay, AetherComputee, ZenLLM, GrexLabs, AION Labs, Bee By HEOSSI, FortyTwo, Free.ai, Gonka Broker, HelixMind, Intern AI, Kado AI, Kenari AI, Kilo Gateway, Mixlayer, Orcarouter, Poixe AI, PLaMo API, SEA-LION, Synap, Typhoon AI, Vaaya AI, xKiro AI, Zylo API, Agnes AI, Concentrate AI, APIShare, Auriko, Electra API, Inpherio AI, LLMTR, Munito AI, Opper, Tenstorrent, Tokeness, Kimi (Moonshot), Alibaba Bailian, ModelScope, Tencent Hunyuan, Baidu Qianfan, Volcengine Ark, iFlytek Spark, MiniMax, StepFun
 - Remove Onomeo (site returns 404), AIchixia (deployment disabled)
 + Rename BlazeAI to BlazeAPI (blazeapi.org)
 ```
