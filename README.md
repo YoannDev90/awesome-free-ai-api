@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-106-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-107-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -89,6 +89,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [LiteRouter](https://literouter.com/model_list)                                              | [Models](https://gratisfy.xyz/terminal?cap=none&providers=literouter)          | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [LLM-Gateway](https://llmgateway.io/models?filters=1&free=true)                              | [Models](https://gratisfy.xyz/terminal?cap=none&providers=llmgateway)          | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [LLM7](https://llm7.io)                                                                      | [Models](https://gratisfy.xyz/terminal?cap=none&providers=llm7)                | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
+| [LLMTR](https://llmtr.com) | [Models](https://llmtr.com/v1/models) | [Requirements](https://llmtr.com/pricing) | ✅ | 2026-12-16 | [Status](https://llmtr.com) |
 | [Logfare](https://logfare.ai/)                                                                | [Models](https://gratisfy.xyz/terminal?cap=none&providers=logfare)             | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [MegaNova](https://console.meganova.ai/serverless)                                           | [Models](https://gratisfy.xyz/terminal?cap=none&providers=meganova)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [Merkium](https://www.merkium.nl)                                                            | [Models](https://www.merkium.nl/docs/models)                                   | [Requirements](https://chat.merkium.nl)        |        | 2026-11-09   |                                       |
