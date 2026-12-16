@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-81-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-82-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -45,6 +45,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [Atessa](https://atessa.top/)                                                                | [Models](https://atessa.top/)                                                  | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://atessa.top/) |
 | [AwanLLM](https://www.awanllm.com/models)                                                    | [Models](https://gratisfy.xyz/terminal?cap=none&providers=awanllm)             | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [BazaarLink](https://bazaarlink.ai/free)                                                     | [Models](https://gratisfy.xyz/terminal?cap=none&providers=bazaarlink)          | [Requirements](https://bazaarlink.ai/free)     | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
+| [Bee By HEOSSI](https://bee.heossi.com) | [Models](https://api.bee.heossi.com/bee/models) | [Requirements](https://bee.heossi.com/pricing) | ✅ | 2026-12-16 | [Status](https://bee.heossi.com) |
 | [BlazeAPI](https://blazeapi.org/) | [Models](https://blazeapi.org/models) | [Requirements](https://blazeapi.org/docs) | ✅ | 2026-12-16 | [Status](https://blazeapi.org/status) |
 | [Cerebras](https://inference-docs.cerebras.ai/models/overview)                               | [Models](https://gratisfy.xyz/terminal?cap=none&providers=cerebras)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [cheapllm.shop](https://cheapllm.shop)                                                       | [Models](https://cheapllm.shop/docs)                                           | [Requirements](https://cheapllm.shop/docs#free-tier) |        | 2026-11-15   |                                       |
