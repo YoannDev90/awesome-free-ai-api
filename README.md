@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-100-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-101-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -35,6 +35,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ---------------------------------------------- | ------ | ------------ | ------------------------------------- |
 | [A4F](https://www.a4f.co/)                                                             | [Models](https://gratisfy.xyz/terminal?cap=none&providers=a4f)                 | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [AetherComputee](https://aethercomputee.com) | [Models](https://api.aethercomputee.com/v1/models) | [Requirements](https://aethercomputee.com/docs) | ✅ | 2026-12-16 | [Status](https://aethercomputee.com/status) |
+| [Agnes AI](https://www.agnes-ai.com) | [Models](https://apihub.agnes-ai.com/v1/models) | [Requirements](https://www.agnes-ai.com) | ✅ | 2026-12-16 | [Status](https://www.agnes-ai.com) |
 | [AI Horde](https://aihorde.net/details/models)                                               | [Models](https://gratisfy.xyz/terminal?cap=none&providers=ai-horde)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [AI Pooled](https://ai.pooled.dev)                                                           | [Models](https://gratisfy.xyz/terminal?cap=none&providers=ai-pooled)           | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [AIHubMix](https://aihubmix.com/models)                                                      | [Models](https://gratisfy.xyz/terminal?cap=none&providers=aihubmix)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
