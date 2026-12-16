@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-102-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-103-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -42,6 +42,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [AION Labs](https://www.aionlabs.ai) | [Models](https://api.aionlabs.ai/v1/models) | [Requirements](https://www.aionlabs.ai/pricing) | ✅ | 2026-12-16 | [Status](https://www.aionlabs.ai) |
 | [AnyAPI](https://anyapi.ai/pricing)                                                           | [Models](https://gratisfy.xyz/terminal?cap=none&providers=anyapi)              | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [Apertis](https://apertis.ai/models?sort=price_low)                                          | [Models](https://gratisfy.xyz/terminal?cap=none&providers=apertis)             | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
+| [APIShare](https://apishare.cc) | [Models](https://apishare.cc/v1/models) | [Requirements](https://apishare.cc/docs) | ✅ | 2026-12-16 | [Status](https://apishare.cc) |
 | [AquaDevs](https://aquadevs.com/plan)                                                        | [Models](https://gratisfy.xyz/terminal?cap=none&providers=aquadevs)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [Atessa](https://atessa.top/)                                                                | [Models](https://atessa.top/)                                                  | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://atessa.top/) |
 | [AwanLLM](https://www.awanllm.com/models)                                                    | [Models](https://gratisfy.xyz/terminal?cap=none&providers=awanllm)             | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
