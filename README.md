@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-123-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-124-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -112,6 +112,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [Navy AI](https://api.navy)                                                                  | [Models](https://gratisfy.xyz/terminal?cap=none&providers=navy)                | [Requirements](https://gratisfy.xyz/providers) | ❌      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [Nebius Token Factory](https://nebius.com) | [Models](https://api.tokenfactory.nebius.com/v1/models) | [Requirements](https://nebius.com) | ✅ | 2026-12-16 | [Status](https://nebius.com) |
 | [Nexusify](https://docs.nexusify.co/)                                                        | [Models](https://gratisfy.xyz/terminal?cap=none&providers=nexusify)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
+| [Novita AI](https://novita.ai) | [Models](https://api.novita.ai/v3/openai/models) | [Requirements](https://novita.ai) | ✅ | 2026-12-16 | [Status](https://novita.ai) |
 | [NVIDIA NIM](https://build.nvidia.com/models)                                                | [Models](https://gratisfy.xyz/terminal?cap=none&providers=nvidia-nim)          | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [Ofox](https://ofox.ai/models)                                                                | [Models](https://gratisfy.xyz/terminal?cap=none&providers=ofox)                | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [OhMyGPT](https://www.ohmygpt.com/models)                                                   | [Models](https://gratisfy.xyz/terminal?cap=none&providers=ohmygpt)             | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
@@ -258,7 +259,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 
 - **December 2026**
 ```diff
-+ Add Impact Relay, AetherComputee, ZenLLM, GrexLabs, AION Labs, Bee By HEOSSI, FortyTwo, Free.ai, Gonka Broker, HelixMind, Intern AI, Kado AI, Kenari AI, Kilo Gateway, Mixlayer, Orcarouter, Poixe AI, PLaMo API, SEA-LION, Synap, Typhoon AI, Vaaya AI, xKiro AI, Zylo API, Agnes AI, Concentrate AI, APIShare, Auriko, Electra API, Inpherio AI, LLMTR, Munito AI, Opper, Tenstorrent, Tokeness, Kimi (Moonshot), Alibaba Bailian, ModelScope, Tencent Hunyuan, Baidu Qianfan, Volcengine Ark, iFlytek Spark, MiniMax, StepFun, Baichuan, Together AI, Nebius Token Factory
++ Add Impact Relay, AetherComputee, ZenLLM, GrexLabs, AION Labs, Bee By HEOSSI, FortyTwo, Free.ai, Gonka Broker, HelixMind, Intern AI, Kado AI, Kenari AI, Kilo Gateway, Mixlayer, Orcarouter, Poixe AI, PLaMo API, SEA-LION, Synap, Typhoon AI, Vaaya AI, xKiro AI, Zylo API, Agnes AI, Concentrate AI, APIShare, Auriko, Electra API, Inpherio AI, LLMTR, Munito AI, Opper, Tenstorrent, Tokeness, Kimi (Moonshot), Alibaba Bailian, ModelScope, Tencent Hunyuan, Baidu Qianfan, Volcengine Ark, iFlytek Spark, MiniMax, StepFun, Baichuan, Together AI, Nebius Token Factory, Novita AI
 - Remove Onomeo (site returns 404), AIchixia (deployment disabled)
 + Rename BlazeAI to BlazeAPI (blazeapi.org)
 ```
