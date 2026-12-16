@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-104-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-105-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -60,6 +60,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [Coze](https://www.coze.com/open)                                                            | [Models](https://gratisfy.xyz/terminal?cap=none&providers=coze)                | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [DGrid AI](https://dgrid.ai/models/dgridai/free/)                                            | [Models](https://dgrid.ai/models/dgridai/free/)                                | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [DLab Pulse](https://dlabkeys.com/dlab-pulse.html)                                           | [Models](https://dlabkeys.com/dlab-pulse.html)                                 | [Requirements](https://dlabkeys.com/setup-guide.html) | ❌ | 2026-10-06 | |
+| [Electra API](https://makululinux.us) | [Models](https://makululinux.us:2007/v1/models) | [Requirements](https://makululinux.us) | ✅ | 2026-12-16 | [Status](https://makululinux.us) |
 | [Electron Hub](https://www.electronhub.ai/)                                                   | [Models](https://www.electronhub.ai/pricing)                                  | [Requirements](https://app.electronhub.ai)     | ✅      | 2026-12-16   | [Status](https://www.electronhub.ai/) |
 | [EvolveX](https://www.evolvex.gg/)                                                            | [Models](https://www.evolvex.gg/docs)                                          | [Requirements](https://www.evolvex.gg/docs)    | ✅      | 2026-12-16   | [Status](https://www.evolvex.gg/) |
 | [FastRouter](https://fastrouter.ai/models/)                                                  | [Models](https://gratisfy.xyz/terminal?cap=none&providers=fastrouter)          | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
