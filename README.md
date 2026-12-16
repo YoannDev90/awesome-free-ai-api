@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-80-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-81-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -38,6 +38,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [AI Horde](https://aihorde.net/details/models)                                               | [Models](https://gratisfy.xyz/terminal?cap=none&providers=ai-horde)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [AI Pooled](https://ai.pooled.dev)                                                           | [Models](https://gratisfy.xyz/terminal?cap=none&providers=ai-pooled)           | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [AIHubMix](https://aihubmix.com/models)                                                      | [Models](https://gratisfy.xyz/terminal?cap=none&providers=aihubmix)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
+| [AION Labs](https://www.aionlabs.ai) | [Models](https://api.aionlabs.ai/v1/models) | [Requirements](https://www.aionlabs.ai/pricing) | ✅ | 2026-12-16 | [Status](https://www.aionlabs.ai) |
 | [AnyAPI](https://anyapi.ai/pricing)                                                           | [Models](https://gratisfy.xyz/terminal?cap=none&providers=anyapi)              | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [Apertis](https://apertis.ai/models?sort=price_low)                                          | [Models](https://gratisfy.xyz/terminal?cap=none&providers=apertis)             | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [AquaDevs](https://aquadevs.com/plan)                                                        | [Models](https://gratisfy.xyz/terminal?cap=none&providers=aquadevs)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
@@ -215,7 +216,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 
 - **December 2026**
 ```diff
-+ Add Impact Relay, AetherComputee, ZenLLM, GrexLabs
++ Add Impact Relay, AetherComputee, ZenLLM, GrexLabs, AION Labs
 - Remove Onomeo (site returns 404), AIchixia (deployment disabled)
 + Rename BlazeAI to BlazeAPI (blazeapi.org)
 ```
