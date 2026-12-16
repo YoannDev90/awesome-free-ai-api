@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-99-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-100-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -132,6 +132,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [Yingsuan AI](https://yingsuan.top/) | DeepSeek, Kimi K3 (2.8T), GLM-4, Qwen2.5 + 3 free | Email only (no CC) | ✅ | 2026-12-16 | [Status](https://yingsuan.top/) |
 | [Z.AI](https://docs.z.ai/guides/overview/overview)                                           | [Models](https://gratisfy.xyz/terminal?cap=none&providers=zai)                 | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [ZenLLM](https://zenllm.org/) | [Models](https://zenllm.org/models) (1 free) | [Requirements](https://zenllm.org/docs) | ✅ | 2026-12-16 | [Status](https://zenllm.org/status) |
+| [Zylo API](https://zyloai.net) | [Models](https://api.zyloai.net/v1/models) | [Requirements](https://zyloai.net/pricing) | ✅ | 2026-12-16 | [Status](https://zyloai.net) |
 ---
 
 > [!TIP]
