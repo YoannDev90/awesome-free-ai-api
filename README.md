@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-85-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-86-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -69,6 +69,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [Google AI Studio](https://aistudio.google.com/docs/models)                             | [Models](https://gratisfy.xyz/terminal?cap=none&providers=google-ai-studio)    | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [GrexLabs](https://grexlabs.in) | [Models](https://grexlabs.in/models) (21 keyless free) | [Requirements](https://grexlabs.in/docs) | ✅ | 2026-12-16 | [Status](https://grexlabs.in/) |
 | [Groq](https://console.groq.com/docs/models)                                                 | [Models](https://gratisfy.xyz/terminal?cap=none&providers=groq)                | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
+| [HelixMind](https://helixmind.online) | [Models](https://helixmind.online/v1/models) | [Requirements](https://helixmind.online/pricing) | ✅ | 2026-12-16 | [Status](https://helixmind.online) |
 | [Hetzner Inference](https://experiments.hetzner.com)                                          | [Models](https://gratisfy.xyz/terminal?cap=none&providers=hetzner)             | [Requirements](https://docs.hetzner.com/ai/inference-api/overview/) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
 | [Hugging Face Inference](https://huggingface.co/docs/inference-providers/index)                  | [Models](https://huggingface.co/inference/models)                              | [Requirements](https://huggingface.co/docs/inference-providers/index) | ✅      | 2026-12-16   | [Status](https://huggingface.co/inference/models) |
 | [IBM watsonx.ai](https://cloud.ibm.com/docs/apis/watsonx-ai)                                 | [Models](https://gratisfy.xyz/terminal?cap=none&providers=watsonx)             | [Requirements](https://ibm.github.io/watsonx-ai-python-sdk/v1.5.14/fm_models.html) | ✅      | 2026-12-16   | [Status](https://gratisfy.xyz/status) |
