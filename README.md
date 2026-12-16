@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-105-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-106-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -81,6 +81,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [Impact Relay](https://impact-relay.com/models)                                             | [Models](https://impact-relay.com/models)                                      | [Requirements](https://impact-relay.com/docs#free-models) | ✅      | 2026-12-16   | [Status](https://impact-relay.com/status) |
 | [Inception Platform](https://platform.inceptionlabs.ai/)                                                              | [Models](https://docs.inceptionlabs.ai/get-started/models#models-endpoints-and-pricing)                                           | [Requirements](https://docs.inceptionlabs.ai/get-started)           | ❌      | 2026-12-16   | [Status](https://platform.inceptionlabs.ai/) |
 | [Inference.net](https://inference.net)                                                      | [Models](https://inference.net/models/)                                           | [Requirements](https://inference.net/docs/api/quickstart/)           | ✅      | 2026-12-16   | [Status](https://inference.net) |
+| [Inpherio AI](https://inpherio.co.uk) | [Models](https://inpherio.co.uk/v1/models) | [Requirements](https://inpherio.co.uk/pricing) | ✅ | 2026-12-16 | [Status](https://inpherio.co.uk) |
 | [Intern AI](https://internlm.intern-ai.org.cn) | [Models](https://chat.intern-ai.org.cn/api/v1/models) | [Requirements](https://internlm.intern-ai.org.cn/api) | ✅ | 2026-12-16 | [Status](https://internlm.intern-ai.org.cn) |
 | [Kado AI](https://kado.so) | [Models](https://api.kado.so/v1/models) | [Requirements](https://kado.so/docs) | ✅ | 2026-12-16 | [Status](https://kado.so) |
 | [Kenari AI](https://kenari.id) | [Models](https://kenari.id/v1/models) | [Requirements](https://kenari.id/pricing) | ✅ | 2026-12-16 | [Status](https://kenari.id) |
