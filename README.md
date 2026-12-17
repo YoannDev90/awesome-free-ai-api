@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-126-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-127-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -122,6 +122,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [OpenRouter](https://openrouter.ai/models?max_price=0)                                       | [Models](https://gratisfy.xyz/terminal?cap=none&providers=openrouter)          | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-17   | [Status](https://gratisfy.xyz/status) |
 | [Opper](https://opper.ai) | [Models](https://api.opper.ai/v3/compat/models) | [Requirements](https://opper.ai/pricing) | ✅ | 2026-12-17 | [Status](https://opper.ai) |
 | [Orcarouter](https://orcarouter.ai) | [Models](https://api.orcarouter.ai/v1/models) | [Requirements](https://orcarouter.ai/pricing) | ✅ | 2026-12-17 | [Status](https://orcarouter.ai) |
+| [OriginCoder](https://origincoder.com) | [Models](https://origincoder.com/v1/models) (1 free) | [Requirements](https://origincoder.com/model-plaza) | ✅ | 2026-12-17 | [Status](https://origincoder.com) |
 | [PaxSenix API](https://api.paxsenix.org/docs)                                                | [Models](https://gratisfy.xyz/terminal?cap=none&providers=paxsenix)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-17   | [Status](https://gratisfy.xyz/status) |
 | [Pixazo AI](https://www.pixazo.ai/api/pricing-plan)                                          | [Models](https://gratisfy.xyz/terminal?cap=none&providers=pixazo)              | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-17   | [Status](https://gratisfy.xyz/status) |
 | [PLaMo API](https://plamo.preferredai.jp) | [Models](https://api.platform.preferredai.jp/v1/models) | [Requirements](https://plamo.preferredai.jp/api) | ✅ | 2026-12-17 | [Status](https://plamo.preferredai.jp) |
@@ -261,7 +262,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 
 - **December 2026**
 ```diff
-+ Add Impact Relay, AetherComputee, ZenLLM, GrexLabs, AION Labs, Bee By HEOSSI, FortyTwo, Free.ai, Gonka Broker, HelixMind, Intern AI, Kado AI, Kenari AI, Kilo Gateway, Mixlayer, Orcarouter, Poixe AI, PLaMo API, SEA-LION, Synap, Typhoon AI, Vaaya AI, xKiro AI, Zylo API, Agnes AI, Concentrate AI, APIShare, Auriko, Electra API, Inpherio AI, LLMTR, Munito AI, Opper, Tenstorrent, Tokeness, Kimi (Moonshot), Alibaba Bailian, ModelScope, Tencent Hunyuan, Baidu Qianfan, Volcengine Ark, iFlytek Spark, MiniMax, StepFun, Baichuan, Together AI, Nebius Token Factory, Novita AI, Airforce, Rubk
++ Add Impact Relay, AetherComputee, ZenLLM, GrexLabs, AION Labs, Bee By HEOSSI, FortyTwo, Free.ai, Gonka Broker, HelixMind, Intern AI, Kado AI, Kenari AI, Kilo Gateway, Mixlayer, Orcarouter, Poixe AI, PLaMo API, SEA-LION, Synap, Typhoon AI, Vaaya AI, xKiro AI, Zylo API, Agnes AI, Concentrate AI, APIShare, Auriko, Electra API, Inpherio AI, LLMTR, Munito AI, Opper, Tenstorrent, Tokeness, Kimi (Moonshot), Alibaba Bailian, ModelScope, Tencent Hunyuan, Baidu Qianfan, Volcengine Ark, iFlytek Spark, MiniMax, StepFun, Baichuan, Together AI, Nebius Token Factory, Novita AI, Airforce, Rubk, OriginCoder
 - Remove Onomeo (site returns 404), AIchixia (deployment disabled)
 + Rename BlazeAI to BlazeAPI (blazeapi.org)
 ```
