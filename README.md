@@ -90,6 +90,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [Intern AI](https://internlm.intern-ai.org.cn) | [Models](https://chat.intern-ai.org.cn/api/v1/models) | [Requirements](https://internlm.intern-ai.org.cn/api) | ✅ | 2026-12-18 | [Status](https://internlm.intern-ai.org.cn) |
 | [Kado AI](https://kado.so) | [Models](https://api.kado.so/v1/models) | [Requirements](https://kado.so/docs) | ✅ | 2026-12-18 | [Status](https://kado.so) |
 | [Kenari AI](https://kenari.id) | [Models](https://kenari.id/v1/models) | [Requirements](https://kenari.id/pricing) | ✅ | 2026-12-18 | [Status](https://kenari.id) |
+| [Kerox](https://kerox.ai) | [Models](https://kerox.ai/docs) (25+ image/video models) | [Requirements](https://kerox.ai/pricing) | ❌ | 2026-12-19 | |
 | [Kilo Gateway](https://app.kilo.ai) | [Models](https://api.kilo.ai/api/gateway/models) | [Requirements](https://app.kilo.ai) | ✅ | 2026-12-18 | [Status](https://app.kilo.ai) |
 | [Kimi (Moonshot)](https://platform.moonshot.cn) | [Models](https://api.moonshot.cn/v1/models) | [Requirements](https://platform.moonshot.cn) | ✅ | 2026-12-18 | [Status](https://platform.moonshot.cn) |
 | [LiteRouter](https://literouter.com/model_list)                                              | [Models](https://gratisfy.xyz/terminal?cap=none&providers=literouter)          | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-18   | [Status](https://gratisfy.xyz/status) |
@@ -262,7 +263,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 
 - **December 2026**
 ```diff
-+ Add Impact Relay, AetherComputee, ZenLLM, GrexLabs, AION Labs, Bee By HEOSSI, FortyTwo, Free.ai, Gonka Broker, HelixMind, Intern AI, Kado AI, Kenari AI, Kilo Gateway, Mixlayer, Orcarouter, Poixe AI, PLaMo API, SEA-LION, Synap, Typhoon AI, Vaaya AI, xKiro AI, Zylo API, Agnes AI, Concentrate AI, APIShare, Auriko, Electra API, Inpherio AI, LLMTR, Munito AI, Opper, Tenstorrent, Tokeness, Kimi (Moonshot), Alibaba Bailian, ModelScope, Tencent Hunyuan, Baidu Qianfan, Volcengine Ark, iFlytek Spark, MiniMax, StepFun, Baichuan, Together AI, Nebius Token Factory, Novita AI, Airforce, Rubk (temporary), OriginCoder
++ Add Impact Relay, AetherComputee, ZenLLM, GrexLabs, AION Labs, Bee By HEOSSI, FortyTwo, Free.ai, Gonka Broker, HelixMind, Intern AI, Kado AI, Kenari AI, Kilo Gateway, Mixlayer, Orcarouter, Poixe AI, PLaMo API, SEA-LION, Synap, Typhoon AI, Vaaya AI, xKiro AI, Zylo API, Agnes AI, Concentrate AI, APIShare, Auriko, Electra API, Inpherio AI, LLMTR, Munito AI, Opper, Tenstorrent, Tokeness, Kimi (Moonshot), Alibaba Bailian, ModelScope, Tencent Hunyuan, Baidu Qianfan, Volcengine Ark, iFlytek Spark, MiniMax, StepFun, Baichuan, Together AI, Nebius Token Factory, Novita AI, Airforce, Rubk (temporary), OriginCoder, Kerox
 - Remove Onomeo (site returns 404), AIchixia (deployment disabled)
 + Rename BlazeAI to BlazeAPI (blazeapi.org)
 ```
