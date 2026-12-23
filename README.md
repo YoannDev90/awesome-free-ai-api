@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-127-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-128-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -154,6 +154,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [Vercel AI Gateway](https://vercel.com/ai-gateway/models?freeTier=true)                     | [Models](https://vercel.com/ai-gateway/models?freeTier=true)                   | [Requirements](https://vercel.com/docs/ai-gateway/pricing) | ✅      | 2026-12-22   | [Status](https://gratisfy.xyz/status) |
 | [Void AI](https://voidai.app/)                                                               | [Models](https://gratisfy.xyz/terminal?cap=none&providers=voidai)              | [Requirements](https://gratisfy.xyz/providers) | ❌      | 2026-12-22   | [Status](https://gratisfy.xyz/status) |
 | [Volcengine Ark](https://console.volcengine.com/ark) | [Models](https://ark.cn-beijing.volces.com/api/v3/models) | [Requirements](https://console.volcengine.com/ark) | ✅ | 2026-12-22 | [Status](https://console.volcengine.com/ark) |
+| [X-APIKEY](https://x-apikey.com/free-token) | [Models](https://x-apikey.com/api/pricing) (2 free: deepseek-v4.1-flash-1017, hy4-flash) | [Requirements](https://x-apikey.com/free-token) | ✅ | 2026-12-23 | [Status](https://x-apikey.com) |
 | [Xeven Worker](https://ai-image-api.xeven.workers.dev/img)                                   | [Models](https://gratisfy.xyz/terminal?cap=none&providers=xeven-worker)        | [Requirements](https://gratisfy.xyz/providers) | ❌      | 2026-12-22   | [Status](https://gratisfy.xyz/status) |
 | [xKiro AI](https://xkiro.com) | [Models](https://api.xkiro.com/v1/models) | [Requirements](https://xkiro.com/pricing) | ✅ | 2026-12-22 | [Status](https://xkiro.com) |
 | [Yingsuan AI](https://yingsuan.top/) | DeepSeek, Kimi K3 (2.8T), GLM-4, Qwen2.5 + 3 free | Email only (no CC) | ✅ | 2026-12-22 | [Status](https://yingsuan.top/) |
