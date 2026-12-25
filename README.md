@@ -6,7 +6,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 ![GitHub forks](https://img.shields.io/github/forks/YoannDev90/awesome-free-ai-api?style=for-the-badge)
 ![GitHub issues](https://img.shields.io/github/issues/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=issues)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/YoannDev90/awesome-free-ai-api?style=for-the-badge&label=pull%20requests)
-![API count](https://img.shields.io/badge/API_Count-128-blue?style=for-the-badge)
+![API count](https://img.shields.io/badge/API_Count-129-blue?style=for-the-badge)
 
 ![Alt](https://repobeats.axiom.co/api/embed/1e91e9854d6f1da8fb7d9123fe83345a334c7435.svg "Repobeats analytics image")
 
@@ -140,6 +140,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [StudioLM](https://studiolm.dev/)                                                            | [Models](https://gratisfy.xyz/terminal?cap=none&providers=studiolm)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-24   | [Status](https://gratisfy.xyz/status) |
 | [Subaxis](https://subaxis.dev/)                                                              | [Models](https://gratisfy.xyz/terminal?cap=none&providers=subaxis)             | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-24   | [Status](https://gratisfy.xyz/status) |
 | [SubNP](https://subnp.com/free-api)                                                          | [Models](https://gratisfy.xyz/terminal?cap=none&providers=subnp)               | [Requirements](https://gratisfy.xyz/providers) | ❌      | 2026-12-24   | [Status](https://gratisfy.xyz/status) |
+| [SuperToken](https://std.ai.id) | [Models](https://std.ai.id/models) (DeepSeek V4.1 Flash, MiniMax M2.7, Agnes 3.0 Flash free) | [Requirements](https://std.ai.id/pricing) | ✅ | 2026-12-25 | [Status](https://std.ai.id) |
 | [Synap](https://synap.linkrra.com) | [Models](https://synap.linkrra.com/v1/models) | [Requirements](https://synap.linkrra.com/pricing) | ✅ | 2026-12-24 | [Status](https://synap.linkrra.com) |
 | [Tencent Hunyuan](https://console.cloud.tencent.com/hunyuan) | [Models](https://api.hunyuan.cloud.tencent.com/v1/models) | [Requirements](https://console.cloud.tencent.com/hunyuan) | ✅ | 2026-12-24 | [Status](https://console.cloud.tencent.com/hunyuan) |
 | [Tenstorrent](https://console.tenstorrent.com) | [Models](https://console.tenstorrent.com/v1/models) | [Requirements](https://console.tenstorrent.com) | ✅ | 2026-12-24 | [Status](https://console.tenstorrent.com) |
