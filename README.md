@@ -132,7 +132,6 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [Requesty AI](https://www.requesty.ai/models?price=free)                | [Models](https://gratisfy.xyz/terminal?cap=none&providers=requesty)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-31   | [Status](https://gratisfy.xyz/status) |
 | [Rout.my](https://www.rout.my/)                                                              | [Models](https://docs.rout.my/models)                                           | [Requirements](https://docs.rout.my/quickstart) | ✅      | 2026-12-31   | [Status](https://www.rout.my/) |
 | [Routeway AI](https://routeway.ai/models)                                                    | [Models](https://gratisfy.xyz/terminal?cap=none&providers=routeway)            | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-31   | [Status](https://gratisfy.xyz/status) |
-| [Rubk](https://rubk.ai) | [Models](https://rubk.ai/v1/models) (4, temporary free) | [Requirements](https://rubk.ai/pricing) | ✅ | 2026-12-31 | [Status](https://rubk.ai) |
 | [SambaNova Cloud](https://cloud.sambanova.ai)                                              | [Models](https://cloud.sambanova.ai)                                            | [Requirements](https://docs.sambanova.ai/docs/en/models/rate-limits) | ✅      | 2026-12-31   | [Status](https://docs.sambanova.ai/docs/en/models/rate-limits) |
 | [SEA-LION](https://playground.sea-lion.ai) | [Models](https://api.sea-lion.ai/v1/models) | [Requirements](https://playground.sea-lion.ai/pricing) | ✅ | 2026-12-31 | [Status](https://playground.sea-lion.ai) |
 | [SiliconFlow](https://cloud.siliconflow.cn)                                               | [Models](https://cloud.siliconflow.cn/models)                                  | [Requirements](https://docs.siliconflow.com) | ✅      | 2026-12-31   | [Status](https://cloud.siliconflow.cn/models) |
@@ -259,12 +258,12 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 - **November 2026**
 ```diff
 + Add cheapllm.shop, Coarena
-- Remove ZenLLM, Resurge, SwiftRouter, SixFinger API, Hubs, Crax, Completions
+- Remove Resurge, SwiftRouter, SixFinger API, Hubs, Crax, Completions
 ```
 
 - **December 2026**
 ```diff
-+ Add Impact Relay, AetherComputee, ZenLLM, GrexLabs, AION Labs, Bee By HEOSSI, FortyTwo, Free.ai, Gonka Broker, HelixMind, Intern AI, Kado AI, Kenari AI, Kilo Gateway, Mixlayer, Orcarouter, Poixe AI, PLaMo API, SEA-LION, Synap, Typhoon AI, Vaaya AI, xKiro AI, Zylo API, Agnes AI, Concentrate AI, APIShare, Auriko, Electra API, Inpherio AI, LLMTR, Munito AI, Opper, Tenstorrent, Tokeness, Kimi (Moonshot), Alibaba Bailian, ModelScope, Tencent Hunyuan, Baidu Qianfan, Volcengine Ark, iFlytek Spark, MiniMax, StepFun, Baichuan, Together AI, Nebius Token Factory, Novita AI, Airforce, Rubk (temporary), OriginCoder
++ Add Impact Relay, AetherComputee, GrexLabs, AION Labs, Bee By HEOSSI, FortyTwo, Free.ai, Gonka Broker, HelixMind, Intern AI, Kado AI, Kenari AI, Kilo Gateway, Mixlayer, Orcarouter, Poixe AI, PLaMo API, SEA-LION, Synap, Typhoon AI, Vaaya AI, xKiro AI, Zylo API, Agnes AI, Concentrate AI, APIShare, Auriko, Electra API, Inpherio AI, LLMTR, Munito AI, Opper, Tenstorrent, Tokeness, Kimi (Moonshot), Alibaba Bailian, ModelScope, Tencent Hunyuan, Baidu Qianfan, Volcengine Ark, iFlytek Spark, MiniMax, StepFun, Baichuan, Together AI, Nebius Token Factory, Novita AI, Airforce, OriginCoder
 - Remove Onomeo, AIchixia, Nexusify
 + Rename BlazeAI to BlazeAPI (blazeapi.org)
 ```
