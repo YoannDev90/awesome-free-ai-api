@@ -113,7 +113,6 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 | [NaraRouter](https://router.bynara.id/) | [Models](https://router.bynara.id/ai-models) | [Requirements](https://router.bynara.id/register) | ✅ | 2026-12-31 | [Status](https://router.bynara.id/) |
 | [Navy AI](https://api.navy)                                                                  | [Models](https://gratisfy.xyz/terminal?cap=none&providers=navy)                | [Requirements](https://gratisfy.xyz/providers) | ❌      | 2026-12-31   | [Status](https://gratisfy.xyz/status) |
 | [Nebius Token Factory](https://nebius.com) | [Models](https://api.tokenfactory.nebius.com/v1/models) | [Requirements](https://nebius.com) | ✅ | 2026-12-31 | [Status](https://nebius.com) |
-| [Nexusify](https://docs.nexusify.co/)                                                        | [Models](https://gratisfy.xyz/terminal?cap=none&providers=nexusify)            | [Requirements](https://gratisfy.xyz/providers) | ❌      | 2026-12-31   | [Status](https://gratisfy.xyz/status) |
 | [Novita AI](https://novita.ai) | [Models](https://api.novita.ai/v3/openai/models) | [Requirements](https://novita.ai) | ✅ | 2026-12-31 | [Status](https://novita.ai) |
 | [NVIDIA NIM](https://build.nvidia.com/models)                                                | [Models](https://gratisfy.xyz/terminal?cap=none&providers=nvidia-nim)          | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-31   | [Status](https://gratisfy.xyz/status) |
 | [Ofox](https://ofox.ai/models)                                                                | [Models](https://gratisfy.xyz/terminal?cap=none&providers=ofox)                | [Requirements](https://gratisfy.xyz/providers) | ✅      | 2026-12-31   | [Status](https://gratisfy.xyz/status) |
@@ -266,7 +265,7 @@ A list of APIs providing AI models, free of charge, as well as the models availa
 - **December 2026**
 ```diff
 + Add Impact Relay, AetherComputee, ZenLLM, GrexLabs, AION Labs, Bee By HEOSSI, FortyTwo, Free.ai, Gonka Broker, HelixMind, Intern AI, Kado AI, Kenari AI, Kilo Gateway, Mixlayer, Orcarouter, Poixe AI, PLaMo API, SEA-LION, Synap, Typhoon AI, Vaaya AI, xKiro AI, Zylo API, Agnes AI, Concentrate AI, APIShare, Auriko, Electra API, Inpherio AI, LLMTR, Munito AI, Opper, Tenstorrent, Tokeness, Kimi (Moonshot), Alibaba Bailian, ModelScope, Tencent Hunyuan, Baidu Qianfan, Volcengine Ark, iFlytek Spark, MiniMax, StepFun, Baichuan, Together AI, Nebius Token Factory, Novita AI, Airforce, Rubk (temporary), OriginCoder
-- Remove Onomeo (site returns 404), AIchixia (deployment disabled)
+- Remove Onomeo, AIchixia, Nexusify
 + Rename BlazeAI to BlazeAPI (blazeapi.org)
 ```
 
