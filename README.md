@@ -281,9 +281,10 @@ Please ensure updates are accurate and follow the format.
 
 ## 🎉 Acknowledgements
 
-- @wi1d3n_yu4n (Discord)
-- @redac1ed. (Discord)
-- @kines966176 (Discord)
-- @morrisdweck (Discord)
-- @onepaperbox (Github)
+### Discord users :
+- @wi1d3n_yu4n
+- @redac1ed.
+- @kines966176
+- @morrisdweck
+### Our partner :
 - [gratisfy.xyz](https://gratisfy.xyz/providers)
